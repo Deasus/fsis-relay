@@ -1,0 +1,6 @@
+{
+  "app": "node bin/relay.mjs",
+  "context": {
+    "@aws-cdk/core:newStyleStackSynthesis": true
+  }
+}
