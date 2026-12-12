@@ -1,0 +1,12 @@
+{
+  "tried_at": "2026-12-12T12:20:00Z",
+  "ok": false,
+  "http": 403,
+  "status": "HTTP 403 (Reference #18.c8293417.1797078000.12f8224a)",
+  "error_reference": "Reference #18.c8293417.1797078000.12f8224a",
+  "from_ip": "16.59.3.248",
+  "last_ok_at": null,
+  "records_held": 0,
+  "api": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
+  "about": "One FSIS Recall API call from this relay's fixed address, at most every 6 hours; recalls.json is FSIS's last good answer, unchanged."
+}
